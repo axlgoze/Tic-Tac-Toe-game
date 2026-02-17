@@ -1,0 +1,65 @@
+/* Variables de color para fácil personalización */
+:root {
+    --bg-color: #2c3e50;
+    --board-bg: #34495e;
+    --cell-color: #1abc9c;
+    --cell-hover: #16a085;
+    --accent-color: #f1c40f;
+    --text-color: #ecf0f1;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text-color);
+}
+
+.game {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    background: var(--board-bg);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 0 #23313f, 0 20px 30px rgba(0,0,0,0.5);
+    margin: 9rem;
+}
+
+/* El tablero */
+.game__board {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 10px;
+    width: max-content;
+}
+
+.cell {
+    width: 75px;
+    height: 75px;
+    background-color: var(--cell-color);
+    cursor: pointer;
+    transition: transform 0.2s;
+    align-content: center;
+}
+
+/* Estilo para el jugador actual */
+.game__player {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.winner{
+    border: solid 3px greenyellow;
+}
+
+.draw{
+    border: solid 3px rgb(255, 134, 47);
+}
